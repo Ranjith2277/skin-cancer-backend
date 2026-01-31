@@ -1,0 +1,10 @@
+flask
+tensorflow
+pillow
+flask
+flask-cors
+tensorflow
+numpy
+pillow
+gunicorn
+
